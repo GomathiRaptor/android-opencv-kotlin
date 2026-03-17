@@ -18,7 +18,7 @@ This is an Android app built using **Jetpack Compose + OpenCV + TensorFlow Lite*
 
 ## 📸 Screenshot
 
-![App Screenshot](screenshot.png)
+![App Screenshot](screenshot.jpg)
 
 ## ▶️ How it works
 1. Camera captures frame
